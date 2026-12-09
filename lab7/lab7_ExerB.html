@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KampusFit Club Membership</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <h2>KampusFit</h2>
+
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main>
+
+        <!-- BANNER SECTION -->
+        <header class="banner">
+
+            <img src="fitness-banner.jpg"
+                 alt="Students exercising together">
+
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Forever.</p>
+            </div>
+
+        </header>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section" id="about">
+
+            <h2>About KampusFit</h2>
+
+            <p>
+                KampusFit is a student club that encourages
+                an active and healthy lifestyle through fun
+                fitness activities.
+
+                Members can participate in group workouts,
+                jogging sessions, sports and wellness
+                programmes while meeting other students.
+            </p>
+
+        </section>
+
+
+        <!-- COACH PROFILE SECTION -->
+        <section class="section" id="coach">
+
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+
+                <img src="coach.jpg"
+                     alt="KampusFit fitness coach"
+                     class="profile-image">
+
+                <h3>Coach Daniel</h3>
+
+                <p class="coach-title">
+                    Certified Fitness Coach
+                </p>
+
+                <p>
+                    Coach Daniel helps students improve their
+                    fitness through safe exercises, motivation
+                    and practical training guidance.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.youtube.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">YouTube</a>
+
+                </div>
+
+                <!-- Contact Button -->
+                <a class="contact-button"
+                   href="mailto:kampusfit@example.com">
+                    Contact
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOIN SECTION -->
+        <section class="section" id="join">
+
+            <h2>Join KampusFit</h2>
+
+            <p>
+                Complete the form below to become a member
+                of our club.
+            </p>
+
+            <!-- FORM PROGRESS BAR -->
+            <div class="progress-area">
+
+                <div class="progress-container"
+                     id="progressContainer"
+                     role="progressbar"
+                     aria-label="Form completion progress"
+                     aria-valuemin="0"
+                     aria-valuemax="100"
+                     aria-valuenow="0">
+
+                    <div class="progress-bar"
+                         id="progressBar">
+                    </div>
+
+                </div>
+
+                <p id="progressText">0% completed</p>
+
+                <p id="progressMessage"></p>
+
+            </div>
+
+
+            <!-- FORM ON BACKGROUND IMAGE -->
+            <div class="form-background">
+
+                <form id="membershipForm">
+
+                    <h3>Membership Registration</h3>
+
+                    <!-- Name Field -->
+                    <label for="name">Full Name</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your full name"
+                           required>
+
+
+                    <!-- Email Field -->
+                    <label for="email">E-mail Address</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your e-mail"
+                           required>
+
+
+                    <!-- Phone Field -->
+                    <label for="phone">Phone Number</label>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="Enter your phone number"
+                           required>
+
+
+                    <!-- Preferred Activity -->
+                    <label for="activity">Preferred Activity</label>
+
+                    <select id="activity"
+                            name="activity"
+                            required>
+
+                        <option value="">Select an activity</option>
+                        <option value="Group Workout">Group Workout</option>
+                        <option value="Jogging">Jogging</option>
+                        <option value="Yoga">Yoga</option>
+                        <option value="Sports">Sports</option>
+
+                    </select>
+
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submitButton">
+                        Submit Registration
+                    </button>
+
+                    <p id="formMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 KampusFit Club. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
