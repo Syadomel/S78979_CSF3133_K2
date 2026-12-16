@@ -1,0 +1,340 @@
+
+/* =================================
+   FUTURETECH SOLUTIONS
+   Premium Corporate Website Design
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #101d35;
+    --blue: #2563eb;
+    --light-blue: #eff6ff;
+    --white: #ffffff;
+    --text: #526078;
+    --background: #f7f9fc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--navy);
+    padding: 18px 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.navbar-brand span {
+    color: #60a5fa;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #60a5fa !important;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+
+    background:
+        linear-gradient(
+            rgba(10, 25, 50, 0.82),
+            rgba(10, 25, 50, 0.88)
+        ),
+        url('https://images.unsplash.com/photo-1518770660439-4636190af475')
+        center/cover no-repeat;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.2;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.hero p {
+    color: #dbeafe;
+    font-size: 17px;
+    max-width: 680px;
+    margin: 25px auto;
+}
+
+.hero .btn {
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 14px 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--navy);
+}
+
+.section-title p {
+    color: var(--text);
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* PAGE HEADER */
+
+.page-header {
+    background: linear-gradient(120deg, #101d35, #1e40af);
+    color: white;
+    padding: 95px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.page-header p {
+    color: #dbeafe;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+/* ABOUT SECTION */
+
+.about-box {
+    background: white;
+    padding: 40px;
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.about-box:hover {
+    box-shadow: 0 12px 35px rgba(16,29,53,0.08);
+    transform: translateY(-4px);
+}
+
+.about-box h2 {
+    color: var(--blue);
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.about-box p {
+    color: var(--text);
+    font-size: 15px;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+    background: white;
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+    padding: 35px 25px;
+    text-align: left;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #93b4ff;
+    box-shadow: 0 15px 35px rgba(37,99,235,0.10);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--light-blue);
+    color: var(--blue);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.service-card h4 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* CONTACT FORM */
+
+.contact-box {
+    background: white;
+    padding: 45px;
+    border-radius: 14px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 12px 35px rgba(16,29,53,0.05);
+}
+
+.contact-box h2 {
+    font-weight: 800;
+    font-size: 27px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--navy);
+}
+
+.form-control {
+    padding: 13px 15px;
+    border: 1px solid #dce3ed;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.10);
+}
+
+.btn-primary {
+    background: var(--blue);
+    border: none;
+    border-radius: 7px;
+    padding: 13px 25px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: #cbd5e1;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .page-header {
+        padding: 65px 15px;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .about-box,
+    .contact-box {
+        padding: 25px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
