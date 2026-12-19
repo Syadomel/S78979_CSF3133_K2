@@ -1,0 +1,294 @@
+/* 1. Import brand colours and Bootstrap theme variables. */
+:root {
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "DM Sans", Arial, sans-serif;
+  --bs-body-color: #292443;
+  --tech-purple: #6d28d9;
+  --tech-purple-dark: #32136f;
+  --tech-yellow: #ffc629;
+  --tech-lilac: #f5f1ff;
+}
+
+/* 2. General page styles. */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--bs-body-color);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Poppins", sans-serif;
+}
+
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+/* 3. Navigation bar and brand. */
+.tech-navbar {
+  background: var(--tech-purple);
+  box-shadow: 0 3px 14px rgba(31, 14, 75, 0.18);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.brand-icon {
+  color: var(--tech-yellow);
+  margin-right: 0.35rem;
+}
+
+.tech-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0 0.25rem;
+}
+
+.tech-navbar .nav-link:hover,
+.tech-navbar .nav-link.active {
+  color: var(--tech-yellow);
+  font-weight: 700;
+}
+
+.tech-navbar .nav-link.active {
+  border-bottom: 2px solid var(--tech-yellow);
+}
+
+.btn-cart {
+  background: var(--tech-yellow);
+  color: #30204d;
+  font-weight: 700;
+  border: 0;
+}
+
+.btn-cart:hover {
+  background: #ffda65;
+  color: #30204d;
+}
+
+.cart-badge {
+  background: #241044;
+  color: #fff;
+  margin-left: 0.2rem;
+}
+
+/* 4. Custom branded buttons. */
+.btn-brand {
+  background: var(--tech-yellow);
+  border: 1px solid var(--tech-yellow);
+  color: #2c2048;
+  font-weight: 700;
+  border-radius: 7px;
+  padding: 0.65rem 1.15rem;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: #ffda65;
+  border-color: #ffda65;
+  color: #2c2048;
+}
+
+/* 5. Hero header with a cover background image. */
+.hero-header {
+  position: relative;
+  overflow: hidden;
+  padding: 4.5rem 0;
+  color: #fff;
+  background-image: linear-gradient(110deg, rgba(37, 12, 88, 0.94), rgba(109, 40, 217, 0.78)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-header h1 {
+  color: #fff;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-kicker {
+  color: var(--tech-yellow);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.hero-text {
+  max-width: 490px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 310px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(15, 5, 45, 0.3);
+}
+
+/* 6. Product section and headings. */
+.section-heading h2,
+.contact-section h2 {
+  color: var(--tech-purple-dark);
+  font-weight: 700;
+}
+
+.section-heading p:last-child {
+  color: #77718a;
+  margin-bottom: 0;
+}
+
+.section-kicker {
+  color: var(--tech-purple);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.35rem;
+}
+
+/* 7. Product cards and product picture areas. */
+.product-card {
+  overflow: hidden;
+  border: 1px solid #e9e3f5;
+  border-radius: 12px;
+  box-shadow: 0 5px 16px rgba(49, 25, 100, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(49, 25, 100, 0.16);
+}
+
+.product-picture {
+  min-height: 185px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+.picture-mouse {
+  background: linear-gradient(135deg, #c4a7ff, #6f2bd2);
+}
+
+.picture-hub {
+  background: linear-gradient(135deg, #ffc83d, #9b43bc);
+}
+
+.picture-stand {
+  background: linear-gradient(135deg, #9eafff, #272b61);
+}
+
+.picture-symbol {
+  font-size: 4rem;
+  line-height: 1;
+  filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.15));
+}
+
+.product-card .card-title {
+  color: #2c2048;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.product-card .card-text {
+  color: #77718a;
+  font-size: 0.9rem;
+}
+
+.product-price {
+  color: var(--tech-purple);
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+/* 8. Contact section. */
+.contact-section {
+  background: var(--tech-lilac);
+}
+
+/* 9. Shopping cart modal. */
+.cart-modal-header {
+  background: var(--tech-purple);
+  color: #fff;
+}
+
+.cart-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #eee9f6;
+}
+
+.cart-line:last-child {
+  border-bottom: 0;
+}
+
+.cart-line-name {
+  font-weight: 600;
+}
+
+.cart-total {
+  color: var(--tech-purple);
+  font-size: 1.15rem;
+}
+
+.empty-cart-message {
+  color: #77718a;
+}
+
+/* 10. Footer styling. */
+.tech-footer {
+  background: #211044;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 2.5rem 0;
+  font-size: 0.9rem;
+}
+
+.footer-brand {
+  display: inline-block;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  text-decoration: none;
+}
+
+.footer-brand:hover {
+  color: var(--tech-yellow);
+}
+
+/* 11. Responsive layout adjustments. */
+@media (max-width: 767.98px) {
+  .hero-header {
+    padding: 3.5rem 0;
+    text-align: center;
+  }
+
+  .hero-text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image {
+    max-height: 240px;
+  }
+
+  .section-padding {
+    padding: 3.25rem 0;
+  }
+}
