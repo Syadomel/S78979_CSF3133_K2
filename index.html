@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSF 3133 WEB BASED INTERFACE DESIGN</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7fc;
+            color: #26344a;
+        }
+
+        header {
+            background: linear-gradient(135deg, #102747, #244c78);
+            color: white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 9%;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #a9d5ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 95px 20px 110px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .subtitle {
+            color: #8dc8ff;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            line-height: 1.3;
+            margin-bottom: 22px;
+        }
+
+        .description {
+            color: #d5e2f1;
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: 0 auto 32px;
+        }
+
+        .main-btn {
+            display: inline-block;
+            background-color: white;
+            color: #17385d;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .main-btn:hover {
+            background-color: #a9d5ff;
+            transform: translateY(-3px);
+        }
+
+        main {
+            padding: 75px 9%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading .subtitle {
+            color: #3977b7;
+        }
+
+        .section-heading h2 {
+            font-size: 32px;
+            color: #183653;
+            margin-bottom: 12px;
+        }
+
+        .section-heading p:last-child {
+            color: #748196;
+            font-size: 15px;
+        }
+
+        .lab-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .lab-card {
+            background-color: white;
+            padding: 28px 22px;
+            border-radius: 14px;
+            border: 1px solid #e3eaf3;
+            box-shadow: 0 5px 18px rgba(25,55,90,0.06);
+            transition: 0.3s;
+        }
+
+        .lab-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px rgba(25,55,90,0.13);
+        }
+
+        .lab-number {
+            display: inline-block;
+            background-color: #e8f2ff;
+            color: #28639e;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 8px 13px;
+            border-radius: 7px;
+            margin-bottom: 18px;
+        }
+
+        .lab-card h3 {
+            color: #183653;
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+
+        .lab-card p {
+            color: #8793a3;
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        .lab-card a {
+            display: block;
+            background-color: #edf4fc;
+            color: #244c78;
+            text-align: center;
+            padding: 11px 8px;
+            margin-top: 10px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .lab-card a:hover {
+            background-color: #244c78;
+            color: white;
+            transform: translateX(3px);
+        }
+
+        footer {
+            background-color: #102747;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        footer h3 {
+            font-size: 24px;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: #c1d0e0;
+            margin-bottom: 8px;
+        }
+
+        .copyright {
+            margin-top: 20px;
+            color: #91a9c3;
+        }
+
+        @media (max-width: 1000px) {
+            .lab-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 20px 6%;
+            }
+
+            .hero {
+                padding: 70px 20px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            main {
+                padding: 55px 6%;
+            }
+
+            .section-heading h2 {
+                font-size: 26px;
+            }
+
+            .lab-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+            <div class="logo">CSF3133</div>
+            <a href="#labs">My Laboratory</a>
+        </nav>
+
+        <section class="hero">
+            <p class="subtitle">MY COURSE PORTFOLIO</p>
+
+            <h1>CSF 3133<br>WEB BASED INTERFACE DESIGN</h1>
+
+            <p class="description">
+                Welcome to my laboratory portfolio. Explore all laboratory
+                exercises and additional activities from Lab 1 to Lab 8.
+            </p>
+
+            <a href="#labs" class="main-btn">Explore My Labs</a>
+        </section>
+
+    </header>
+
+    <main id="labs">
+
+        <section class="section-heading">
+            <p class="subtitle">MY LEARNING JOURNEY</p>
+            <h2>Laboratory Exercises</h2>
+            <p>Choose a laboratory exercise below to get started.</p>
+        </section>
+
+        <div class="lab-container">
+
+            <div class="lab-card">
+                <span class="lab-number">01</span>
+                <h3>Lab 1</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab1/lab-exercise.html">Lab Exercise</a>
+                <a href="lab1/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab1/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">02</span>
+                <h3>Lab 2</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab2/lab-exercise.html">Lab Exercise</a>
+                <a href="lab2/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab2/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">03</span>
+                <h3>Lab 3</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab3/lab-exercise.html">Lab Exercise</a>
+                <a href="lab3/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab3/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">04</span>
+                <h3>Lab 4</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab4/lab-exercise.html">Lab Exercise</a>
+                <a href="lab4/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab4/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">05</span>
+                <h3>Lab 5</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab5/lab-exercise.html">Lab Exercise</a>
+                <a href="lab5/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab5/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">06</span>
+                <h3>Lab 6</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab6/lab-exercise.html">Lab Exercise</a>
+                <a href="lab6/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab6/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">07</span>
+                <h3>Lab 7</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab7/lab-exercise.html">Lab Exercise</a>
+                <a href="lab7/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab7/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+            <div class="lab-card">
+                <span class="lab-number">08</span>
+                <h3>Lab 8</h3>
+                <p>Laboratory Exercise Collection</p>
+                <a href="lab8/lab-exercise.html">Lab Exercise</a>
+                <a href="lab8/additional-exercise-a.html">Additional Exercise A</a>
+                <a href="lab8/additional-exercise-b.html">Additional Exercise B</a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <h3>CSF 3133</h3>
+        <p>WEB BASED INTERFACE DESIGN</p>
+        <p class="copyright">
+            &copy; 2026 My Course Portfolio. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
